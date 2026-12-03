@@ -5,9 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=moonstress" alt="moonstress" /></a> </p>
 
-- 🔭 I’m currently working on **Fluentia Virtus E-Commerce**
+- 🔭 I’m currently working on **CliffHanger**
 
-- 🌱 I’m currently learning **Databases**
+- 🌱 I’m currently learning **Data Science**
 
 - 👨‍💻 All of my projects are available at [https://github.com/Moonstress](https://github.com/Moonstress)
 
@@ -15,7 +15,6 @@
 
 - ⚡ I like **videogames, reading, programming, crafts, psychology and martial arts.**
 
-- 💬 Ask me about **css, html, Sass, Javascript**
 <br><br>
 <h3 align="left">Connect with me:</h3>
 <p align="left">
